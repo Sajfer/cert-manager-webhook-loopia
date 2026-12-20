@@ -6,8 +6,8 @@ IMAGE_TAG := "latest"
 
 # etcd, kube-apiserver and kubectl for the conformance test, matching the
 # k8s.io library versions in go.mod.
-ENVTEST_VERSION ?= v0.25.2
-ENVTEST_K8S_VERSION ?= 1.36.2
+ENVTEST_VERSION ?= v0.25.3
+ENVTEST_K8S_VERSION ?= 1.37.0
 SETUP_ENVTEST := go run sigs.k8s.io/controller-runtime/tools/setup-envtest@$(ENVTEST_VERSION)
 
 test:

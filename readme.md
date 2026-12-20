@@ -81,7 +81,7 @@ git push origin v1.2.0
 
 ### 1.3. Compatibility
 
-This webhook is built against [cert-manager] v1.21 and the Kubernetes v1.36 client libraries.
+This webhook is built against [cert-manager] v1.22 and the Kubernetes v1.37 client libraries.
 
 ## 2. Installation
 
@@ -111,7 +111,7 @@ helm repo update
 Install Cert-Manager (with CRD´s):
 
 ```shell
-helm install cert-manager jetstack/cert-manager --namespace cert-manager --version v1.21.2 --create-namespace --set crds.enabled=true
+helm install cert-manager jetstack/cert-manager --namespace cert-manager --version v1.22.0 --create-namespace --set crds.enabled=true
 ```
 
 Verify Cert-Manager installation by getting the cert-manager running pods:
